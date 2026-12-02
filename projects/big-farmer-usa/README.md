@@ -3,9 +3,9 @@
 ### A farm-to-market concept built around a better buyer journey.
 
 <p align="center">
-  <a href="https://bigfarmerusa.netlify.app"><strong>OPEN THE HOSTED PREVIEW →</strong></a>
+  <a href="https://iyanudavidstandardteckhome.github.io/iyanu-david-portfolio/projects/big-farmer-usa/index.html"><strong>OPEN THE HOSTED PREVIEW →</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://bigfarmerusa.netlify.app/farm-inputs.html">Explore the farm-inputs guide</a>
+  <a href="https://iyanudavidstandardteckhome.github.io/iyanu-david-portfolio/projects/big-farmer-usa/farm-inputs.html">Explore the farm-inputs guide</a>
 </p>
 
 <p align="center">
