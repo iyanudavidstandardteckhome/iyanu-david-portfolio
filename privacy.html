@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ed">
+    <meta name="description" content="Privacy information for the Iyanu David portfolio inquiry form.">
+    <title>Privacy notice — Iyanu David</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Iyanu David portfolio home">
+        <span class="wordmark-mark" aria-hidden="true">ID</span>
+        <span>Iyanu David<small>Web portfolio</small></span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html#work">Selected work</a>
+        <a href="contact.html">Start a project <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="section-wrap document-main" id="main">
+      <p class="eyebrow">Privacy</p>
+      <h1>A simple note about <em>your details.</em></h1>
+      <p class="document-lead">This notice describes the portfolio inquiry form. The form remains disabled until its Supabase endpoint is configured.</p>
+      <article class="document-panel">
+        <h2>What the form collects</h2>
+        <p>If enabled, the form sends your name, email address, project type, project summary, consent record, and submission time. It does not ask for passwords, payment details, or sensitive personal information.</p>
+
+        <h2>Why and where it is stored</h2>
+        <p>Details are used only to review and respond to project inquiries. They are stored in a private Supabase database controlled by the portfolio owner. The database region depends on the Supabase project selected by the owner; confirm the region before enabling the form. There is no email notification configured, so the owner reviews submissions in the authenticated dashboard.</p>
+
+        <h2>Retention and deletion</h2>
+        <p>The included database schedule is designed to delete submissions after 12 months. This only happens after the owner applies the SQL and verifies the scheduled job. To request access to or deletion of a submission, contact the owner through the <a href="https://github.com/iyanudavidstandardteckhome" target="_blank" rel="noreferrer">GitHub profile</a>.</p>
+
+        <h2>Before enabling submissions</h2>
+        <p>The owner must choose and disclose the Supabase region, apply the database schema and retention schedule, configure the exact website origin, and test the form with made-up contact details. If the endpoint is not configured, the form stays disabled and no details are sent or stored.</p>
+      </article>
+      <a class="contact-back" href="contact.html">Return to the contact form <span aria-hidden="true">↗</span></a>
+    </main>
+    <footer class="site-footer">
+      <div class="section-wrap footer-inner">
+        <a class="wordmark footer-wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">ID</span><span>Iyanu David<small>Web portfolio</small></span></a>
+        <div class="footer-links"><a href="index.html#work">Work</a><a href="contact.html">Contact</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
