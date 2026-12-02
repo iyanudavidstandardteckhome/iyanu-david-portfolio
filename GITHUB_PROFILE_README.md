@@ -4,7 +4,7 @@ I build responsive websites and storefront concepts that help people understand 
 
 ## Selected work
 
-- **[Big Farmer USA](https://github.com/iyanudavidstandardteckhome/big-farmer-usa-portfolio)** — farm-to-market concept with product discovery, a buyer journey, and a Supabase-backed demo inquiry flow. [Open the demo](https://bigfarmerusa.netlify.app).
+- **[Big Farmer USA](https://github.com/iyanudavidstandardteckhome/big-farmer-usa-portfolio)** — farm-to-market concept with product discovery, a buyer journey, and a Supabase-backed demo inquiry flow. [Open the demo](https://iyanudavidstandardteckhome.github.io/iyanu-david-portfolio/projects/big-farmer-usa/index.html).
 - **Big Farmer International** — separate retail-and-wholesale market preview with a quote-first buyer brief.
 - **Paw & Kin** — low-glare pet-care storefront concept with product browsing and responsible placement guidance.
 
