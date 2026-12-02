@@ -1,0 +1,7 @@
+project_id = "your-project-ref"
+
+[functions.submit-lead]
+verify_jwt = false
+
+[functions.submit-portfolio-contact]
+verify_jwt = false
