@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="Big Farmer USA international produce store concept: browse an illustrative retail catalog or prepare a wholesale buyer brief.">
+  <title>Big Farmer USA — International Produce Store</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="demo-ribbon">
+    <span>PORTFOLIO STORE DEMO</span>
+    <p>Illustrative products and prices · No live inventory, checkout or shipping</p>
+    <a href="#demo-limits">How this demo works <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Big Farmer USA home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 42 42" role="img"><path d="M7 32c8-1 12-6 14-14 3 8 6 13 14 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M21 29V11m0 8c-5-1-8-4-9-9 5 0 8 3 9 9Zm0-3c1-6 5-9 10-10 0 5-3 9-10 10Z" fill="currentColor"/><circle cx="32" cy="10" r="3" fill="#c98547"/></svg>
+      </span>
+      <span><strong>BIG FARMER</strong><small>USA · FIELD TO MARKET</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#catalog">Produce</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#wholesale">Wholesale</a>
+    </nav>
+    <div class="header-actions">
+      <label class="market-control"><span>Market preview</span>
+        <select id="market-selector" aria-label="Choose a market preview">
+          <option value="us">United States · USD</option>
+          <option value="fr">France · EUR</option>
+          <option value="de">Germany · EUR</option>
+          <option value="lu">Luxembourg · EUR</option>
+          <option value="uk">United Kingdom · GBP</option>
+          <option value="gh">Ghana · GHS</option>
+          <option value="other" disabled>Other markets · not configured</option>
+        </select>
+      </label>
+      <button class="cart-trigger" id="open-cart" type="button" aria-haspopup="dialog" aria-controls="cart-dialog">
+        <span class="cart-icon" aria-hidden="true">Bag</span><span class="cart-label">Your demo bag</span><span class="cart-count" id="cart-count" aria-live="polite">0</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A FRESHER WAY TO SOURCE</p>
+        <h1 id="hero-title">Good food,<br>grown with <em>purpose.</em></h1>
+        <p class="hero-description">Explore a thoughtfully curated produce store concept for households and professional buyers. Start with a sample retail basket or build a wholesale brief around your needs.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#catalog">Explore the produce <span aria-hidden="true">↘</span></a>
+          <a class="button button-text" href="#wholesale">I’m buying for a business <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-footnote"><span class="mini-check" aria-hidden="true">✓</span> Demo origin scenario: California, USA <span class="footnote-divider">·</span> Destination preview only</div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1500&q=88" alt="Colorful fresh produce arranged at a market" fetchpriority="high">
+        <div class="hero-image-caption"><span class="caption-mark">01</span><span>FROM HARVEST<br>TO YOUR TABLE</span></div>
+        <div class="hero-image-stamp"><span>GROWN WITH CARE</span><strong>FIELD<br>NOTES</strong><span>BIG FARMER USA</span></div>
+      </div>
+      <div class="hero-index" aria-hidden="true"><span>01</span><i></i><span>04</span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Store concept details">
+      <div><span class="trust-icon">01</span><p><strong>Retail + wholesale</strong><small>Two distinct buyer journeys</small></p></div>
+      <div><span class="trust-icon">02</span><p><strong>Market-aware preview</strong><small>Local currency display concept</small></p></div>
+      <div><span class="trust-icon">03</span><p><strong>Fresh-produce focus</strong><small>Curated sample assortment</small></p></div>
+      <div><span class="trust-icon">04</span><p><strong>Quote-first for trade</strong><small>Discuss the details first</small></p></div>
+    </section>
+
+    <section class="intro-section content-wrap" id="how-it-works">
+      <div class="section-label"><span>01 / THE APPROACH</span><span class="label-rule"></span><span>BUY WITH CLARITY</span></div>
+      <div class="intro-grid">
+        <div><p class="eyebrow">Good sourcing begins with a good conversation</p><h2>One field.<br><em>More ways to buy.</em></h2></div>
+        <div class="intro-copy">
+          <p>Big Farmer USA is a portfolio concept for a produce business serving both home cooks and professional buyers. Choose a destination preview, browse sample products, then follow the path that fits your order.</p>
+          <a class="inline-link" href="#wholesale">See the wholesale path <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="journey-cards">
+        <article class="journey-card">
+          <span class="journey-number">A / RETAIL</span><div class="journey-icon retail-icon" aria-hidden="true">01</div>
+          <h3>For the everyday table</h3><p>Explore sample packs, add products to a demo bag and preview a simple retail checkout. No payment is collected.</p>
+          <a href="#catalog">Shop sample produce <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="journey-card journey-card-accent">
+          <span class="journey-number">B / TRADE</span><div class="journey-icon trade-icon" aria-hidden="true">02</div>
+          <h3>For buyers sourcing at scale</h3><p>Select products and share your destination, volume and timing. A real quote would require a confirmed offer and route review.</p>
+          <a href="#wholesale">Build a buyer brief <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="market-band" aria-labelledby="market-heading">
+      <div class="market-band-inner">
+        <div><p class="eyebrow eyebrow-light">YOUR DESTINATION, AT A GLANCE</p><h2 id="market-heading">A store that thinks<br><em>across borders.</em></h2></div>
+        <div class="market-context">
+          <div class="market-context-top"><span class="market-pin" aria-hidden="true">◎</span><span id="market-name">United States</span><span class="market-currency" id="market-currency">USD</span></div>
+          <p id="market-status" role="status" aria-live="polite">Market selection changes the currency display only. Products, route eligibility, stock and delivery are not verified.</p>
+          <span class="market-origin">DEMO ORIGIN INPUT <strong>California, USA</strong></span>
+        </div>
+      </div>
+      <div class="market-countries" aria-label="Available market previews">
+        <span>United States</span><span>France</span><span>Germany</span><span>Luxembourg</span><span>United Kingdom</span><span>Ghana</span>
+      </div>
+    </section>
+
+    <section class="catalog-section content-wrap" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-label"><span>02 / THE PRODUCE</span><span class="label-rule"></span><span>CURATED FOR GOOD EATING</span></div>
+      <div class="catalog-head">
+        <div><p class="eyebrow">A colorful place to begin</p><h2 id="catalog-title">The good stuff,<br><em>in season.</em></h2></div>
+        <p class="catalog-lede">Browse an illustrative selection of fresh produce. Every product, image, pack size and price on this page is a demo example—not a stock offer.</p>
+      </div>
+      <div class="catalog-controls">
+        <div class="mode-switch" role="group" aria-label="Choose how to browse">
+          <button type="button" class="mode-button active" data-mode="retail" aria-pressed="true">Retail preview</button>
+          <button type="button" class="mode-button" data-mode="wholesale" aria-pressed="false">Wholesale sourcing</button>
+        </div>
+        <div class="catalog-filters">
+          <label class="search-control"><span class="sr-only">Search produce</span><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Search the produce" autocomplete="off"></label>
+          <label class="filter-label"><span class="sr-only">Filter by category</span><select id="category-filter"><option value="all">All produce</option></select></label>
+        </div>
+      </div>
+      <p class="mode-note" id="mode-note" role="status">Sample retail packs and illustrative prices. Select another market above to preview static currency conversions.</p>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="catalog-empty" id="catalog-empty" hidden>No sample products match that search. Try another name or category.</p>
+      <div class="catalog-bottom"><span id="catalog-count">12 sample products</span><a class="inline-link" href="#demo-limits">Read the demo limits <span aria-hidden="true">↘</span></a></div>
+    </section>
+
+    <section class="wholesale-section" id="wholesale" aria-labelledby="wholesale-title">
+      <div class="wholesale-photo"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85" alt="Rows of crops growing across a broad cultivated field" loading="lazy"><div class="photo-caption">THE WORK STARTS<br>IN THE FIELD.</div></div>
+      <div class="wholesale-copy">
+        <div class="section-label section-label-light"><span>03 / FOR BUSINESS</span><span class="label-rule"></span><span>WHOLESALE, BY CONVERSATION</span></div>
+        <p class="eyebrow eyebrow-light">A thoughtful first brief</p>
+        <h2 id="wholesale-title">Your next supply<br>conversation <em>starts here.</em></h2>
+        <p class="wholesale-lede">Tell us what you are sourcing, where it needs to go and the kind of volume you have in mind. In a live operation, the team would review the crop, season, pack format, export requirements and route before quoting.</p>
+        <ul class="wholesale-points"><li><span>01</span>Pick products from the catalog</li><li><span>02</span>Share destination and volume</li><li><span>03</span>Review availability and logistics together</li></ul>
+        <a class="button button-cream" href="#buyer-brief">Prepare a demo buyer brief <span aria-hidden="true">↗</span></a>
+        <p class="wholesale-disclaimer">No minimum order, wholesale price, crop availability or export route is represented as confirmed.</p>
+      </div>
+    </section>
+
+    <section class="brief-section content-wrap" id="buyer-brief" aria-labelledby="brief-title">
+      <div class="section-label"><span>04 / YOUR BRIEF</span><span class="label-rule"></span><span>A STARTING POINT, NOT AN ORDER</span></div>
+      <div class="brief-grid">
+        <div class="brief-intro"><p class="eyebrow">For buyers and sourcing teams</p><h2 id="brief-title">Let’s make a<br><em>good brief.</em></h2><p>Use this local demo form to see the shape of a buyer inquiry. It does not submit or store your information.</p>
+          <div class="brief-selection"><span class="brief-selection-icon" aria-hidden="true">+</span><span><strong><span id="brief-product-count">0</span> sample products selected</strong><small id="brief-product-list">Your selected produce will appear here.</small></span><button type="button" id="clear-brief" hidden>Clear</button></div>
+        </div>
+        <form class="buyer-form" id="buyer-form">
+          <div class="form-row"><label>Your name<input name="name" type="text" maxlength="120" autocomplete="name" placeholder="Name" required></label><label>Company<input name="company" type="text" maxlength="160" autocomplete="organization" placeholder="Company name" required></label></div>
+          <div class="form-row"><label>Work email<input name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@company.com" required></label><label>Destination<input name="destination" id="buyer-destination" type="text" maxlength="120" placeholder="City, country" required></label></div>
+          <div class="form-row"><label>Estimated volume<select name="volume"><option>Still exploring</option><option>Sample quantities</option><option>Regular business volumes</option><option>Large-volume sourcing</option></select></label><label>Timing<select name="timing"><option>Flexible / exploring</option><option>As soon as practical</option><option>Planning a future season</option></select></label></div>
+          <label>What are you looking for?<textarea name="requirements" rows="3" maxlength="1200" placeholder="Produce, preferred pack, volume, timing, and any handling requirements"></textarea></label>
+          <button class="button button-dark form-submit" type="submit">Preview my demo brief <span aria-hidden="true">↗</span></button>
+          <p class="form-result" id="form-result" role="status" aria-live="polite"></p>
+          <p class="form-privacy">Demo only: this form stays in your browser and does not send or save the information you enter.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="demo-limits" id="demo-limits" aria-labelledby="limits-title">
+      <div class="limits-inner">
+        <div><p class="eyebrow eyebrow-light">A clear line between concept and commerce</p><h2 id="limits-title">What this demo<br><em>does—and doesn’t—do.</em></h2></div>
+        <div class="limits-copy">
+          <p>This is a portfolio storefront concept, not a live farm, supplier, exporter or retailer. California is a user-provided origin scenario. Product names, pictures, pack sizes, prices, currency conversions and checkout totals are illustrative.</p>
+          <p>No live inventory, payment processing, order submission, shipping quote, cold-chain service, tax calculation, export certification, product eligibility or delivery commitment is connected. Market previews are not confirmation that a route is served.</p>
+          <div class="source-links"><span>Useful rule references</span><a href="https://www.aphis.usda.gov/plant-exports" target="_blank" rel="noreferrer">USDA APHIS plant exports ↗</a><a href="https://food.ec.europa.eu/plants/plant-health-and-biosecurity/trade-plants-plant-products-non-eu-countries_en" target="_blank" rel="noreferrer">EU plant-health trade ↗</a><a href="https://www.gov.uk/guidance/import-plants-and-plant-products-from-non-eu-countries-to-great-britain" target="_blank" rel="noreferrer">UK plant imports ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 32c8-1 12-6 14-14 3 8 6 13 14 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M21 29V11m0 8c-5-1-8-4-9-9 5 0 8 3 9 9Zm0-3c1-6 5-9 10-10 0 5-3 9-10 10Z" fill="currentColor"/><circle cx="32" cy="10" r="3" fill="#c98547"/></svg></span><span><strong>BIG FARMER</strong><small>USA · FIELD TO MARKET</small></span></a>
+    <p>Good food starts with good ground. <span>Storefront portfolio demo · No live sales</span></p>
+    <a class="footer-top" href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="dialog-header"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cart-title">Your demo bag</h2></div><button class="dialog-close" id="close-cart" type="button" aria-label="Close bag">×</button></div>
+    <div class="dialog-items" id="dialog-items"><p class="dialog-empty">Your demo bag is empty. Browse the produce to get started.</p></div>
+    <div class="dialog-summary"><div class="subtotal-row"><span>Sample subtotal</span><strong id="cart-subtotal">$0.00</strong></div><p id="cart-disclaimer">Sample subtotal only. Shipping, duties and taxes are not calculated.</p><button class="button button-dark dialog-action" id="cart-action" type="button" disabled>Try demo checkout</button><p class="cart-result" id="cart-result" role="status" aria-live="polite"></p></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
